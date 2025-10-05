@@ -1,0 +1,8 @@
+GameProject {
+ ID "ConflictEveronRemixedSkorek"
+ GUID "65AE7A8503C800AB"
+ TITLE "ConflictEveronRemixedSkorek"
+ Dependencies {
+  "58D0FB3206B6F859"
+ }
+}

@@ -1,0 +1,10 @@
+BaseGameTriggerEntity {
+ ID "65B5155D6B91985D"
+ coords 2.798 3.928 3.194
+ TriggerShapeType Sphere
+ SphereRadius 1
+ UpdatePeriod 1
+ ClassesFilter {
+  "ChimeraCharacter"
+ }
+}

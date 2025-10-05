@@ -1,0 +1,21 @@
+GenericEntity {
+ ID "5AFC9B0D8792F4E2"
+ {
+  GenericEntity {
+   ID "5CCED514A5908822"
+   components {
+    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+     Enabled 0
+    }
+   }
+  }
+  GenericEntity {
+   ID "606078EE23DE48AC"
+   components {
+    SCR_AmbientPatrolSpawnPointComponent "{5CCEC6036BBF3EDD}" {
+     Enabled 0
+    }
+   }
+  }
+ }
+}

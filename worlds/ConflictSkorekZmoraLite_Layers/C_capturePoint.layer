@@ -1,0 +1,319 @@
+$grp GenericEntity : "{C7B1B139968FEB4A}Prefabs/Systems/MilitaryBase/ConflictMilitaryBase_USSR_Hard.et" {
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 800
+     }
+    }
+   }
+   SCR_MilitaryBaseAreaMeshComponent "{663CD5A39C575EC7}" {
+    m_fHeight 30
+   }
+  }
+  coords 4427.704 12.654 10737.865
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 500
+     }
+    }
+   }
+  }
+  coords 4414.857 1.594 11080.39
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 4953.106 28.329 11872.04
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 700
+     }
+    }
+   }
+  }
+  coords 6335.857 5.404 9649.485
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 400
+     }
+    }
+   }
+  }
+  coords 4534.54 14.54 9464.228
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 800
+     }
+    }
+   }
+  }
+  coords 4121.587 35.454 7793.758
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1500
+     }
+    }
+   }
+  }
+  coords 2839.682 86.386 6341.369
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1000
+     }
+    }
+   }
+  }
+  coords 2628.64 92.202 5379.575
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 1032.341 2.719 6026.231
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 400
+     }
+    }
+   }
+  }
+  coords 4708.689 161.46 6979.043
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1100
+     }
+    }
+   }
+  }
+  coords 4787.639 162.851 7119.417
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 5763.724 217.042 7057.29
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1100
+     }
+    }
+   }
+  }
+  coords 5276.531 63.732 5327.32
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 7078.215 117.98 6010.934
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 7453.168 137.491 4726.96
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1600
+     }
+    }
+   }
+  }
+  coords 7466.311 164.562 4308.856
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 500
+     }
+    }
+   }
+  }
+  coords 4971.177 2.187 3872.325
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1500
+     }
+    }
+   }
+  }
+  coords 5126.442 14.242 3997.046
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 8807.72 95.924 2780.204
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 9692.674 13.233 1552.593
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 9984.095 2.031 1535.48
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 10180.466 2.531 1491.645
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+   SCR_CoverageRadioComponent "{663CD5A39C575ED0}" {
+    Transceivers {
+     RelayTransceiver "{663CD5A39C575ED5}" {
+      "Transmitting Range" 1300
+     }
+    }
+   }
+  }
+  coords 7185.281 137.41 2335.789
+ }
+ {
+  components {
+   SCR_CampaignMilitaryBaseComponent "{663CD5A39C575EFB}" {
+    m_bIsControlPoint 1
+    m_bDisableWhenUnusedAsHQ 0
+   }
+  }
+  coords 1302.782 38.314 5956.886
+ }
+}
